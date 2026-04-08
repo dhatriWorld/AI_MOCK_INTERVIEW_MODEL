@@ -1,0 +1,5 @@
+FAIL [404]: gemini-1.5-flash => {"error":{"code":404,"message":"models/gemini-1.5-flash is not found for API version v1beta, or is n
+FAIL [404]: gemini-1.5-flash-8b => {"error":{"code":404,"message":"models/gemini-1.5-flash-8b is not found for API version v1beta, or i
+FAIL [404]: gemini-1.5-pro => {"error":{"code":404,"message":"models/gemini-1.5-pro is not found for API version v1beta, or is not
+FAIL [429]: gemini-2.0-flash => {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing 
+FAIL [429]: gemini-2.0-flash-lite => {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing 
